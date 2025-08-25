@@ -1,0 +1,15 @@
+{
+  "name": "collab-docs-pro-backend",
+  "version": "0.2.1",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "quill-delta": "^5.1.0",
+    "socket.io": "^4.7.5",
+    "uuid": "^9.0.1"
+  }
+}
